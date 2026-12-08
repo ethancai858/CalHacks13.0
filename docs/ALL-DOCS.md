@@ -49,7 +49,7 @@ Finance".
 
 **Live demo:** https://calhacks130.vercel.app (web app on Vercel, connected
 to the hosted database and the always-on agent worker)
-**Code:** https://github.com/vitgruib/CalHacks13.0
+**Code:** https://github.com/ethancai858/CalHacks13.0
 
 ## What it is
 
@@ -343,7 +343,7 @@ spacetime --version                       # should say 2.13.0
   fallbacks.
 
 ```sh
-git clone https://github.com/vitgruib/CalHacks13.0 && cd CalHacks13.0
+git clone https://github.com/ethancai858/CalHacks13.0 && cd CalHacks13.0
 cp .env.example .env.local   # fill in keys shared out of band; never commit them
 ```
 
@@ -461,7 +461,7 @@ line and a fix for every caller in the same commit.
 **One-time setup (per person, about 2 minutes):**
 
 ```sh
-git clone https://github.com/vitgruib/CalHacks13.0 && cd CalHacks13.0
+git clone https://github.com/ethancai858/CalHacks13.0 && cd CalHacks13.0
 git config pull.rebase true        # rebase only your unpushed commits on pull
 git config rebase.autoStash true   # don't block pulls on uncommitted work
 git config rerere.enabled true     # reuse conflict resolutions

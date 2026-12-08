@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # One-time setup of the agent worker on a fresh Ubuntu VM (T26). Run on the VM
 # as the admin user (it uses sudo):
-#   curl -fsSL https://raw.githubusercontent.com/vitgruib/CalHacks13.0/main/deploy/agent-worker/setup.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/ethancai858/CalHacks13.0/main/deploy/agent-worker/setup.sh | bash
 # It stops and asks for the Anthropic key before the first start. Safe to re-run. Later updates come from deploy/agent-worker/update.sh (CI).
 set -euo pipefail
-REPO=${GG_REPO:-https://github.com/vitgruib/CalHacks13.0.git}
+REPO=${GG_REPO:-https://github.com/ethancai858/CalHacks13.0.git}
 APP=/opt/grantguard
 ENV_FILE=/etc/grantguard/agents.env
 

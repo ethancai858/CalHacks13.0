@@ -50,7 +50,7 @@ demo_moment: >
   it until the money actually arrives, then every rule passes and the grant
   manager can approve.
 live_url: https://calhacks130.vercel.app
-repo: https://github.com/vitgruib/CalHacks13.0
+repo: https://github.com/ethancai858/CalHacks13.0
 stack:
   database: SpacetimeDB 2.13.0, TypeScript module, hosted on maincloud (20+ tables, 30+ actions)
   agents: TypeScript worker on Node 22, always-on on an Azure VM (systemd), one DB identity per agent
